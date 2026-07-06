@@ -23,19 +23,10 @@ let secret = 7;
 let guess;
 
 do {
-    guess = prompt("Угадайте число:");
-
-    if (guess === null) {
-        break;
-    }
-
-    guess = Number(guess);
-
+    guess = Number(prompt("Угадайте число:"));
 } while (guess !== secret);
 
-if (guess === secret) {
-    alert("Поздравляем! Вы угадали число!");
-}
+alert("Поздравляем! Вы угадали число!");
 
 // Четвертой
 
@@ -43,9 +34,9 @@ let count = Number(prompt("Сколько заголовков вывести?")
 
 for (let i = 1; i <= count; i++) {
     if (i % 2 === 0) {
-        document.write(<h1>Привет, мир!</h1>);
+        document.write("<h1>Привет, мир!</h1>");
     } else {
-        document.write(<h1>Пока, мир!</h1>);
+        document.write("<h1>Пока, мир!</h1>");
     }
 }
 
